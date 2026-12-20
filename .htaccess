@@ -1,0 +1,9 @@
+# public/.htaccess
+#
+# Direciona os erros 404 (URL não encontrado) para a página
+# personalizada 404.php, em vez da página de erro genérica do Apache.
+#
+# NOTA: o caminho abaixo tem de corresponder ao BASE_URL definido em
+# app/config/config.php. Se mudares o BASE_URL (ex: ao configurar um
+# Virtual Host), atualiza também esta linha.
+ErrorDocument 404 /eventhub/public/404.php
